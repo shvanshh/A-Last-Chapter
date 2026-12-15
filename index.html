@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171512">
+<title>For Pranshiiii — A Chapter Apart</title>
+<style>
+:root{--night:#171512;--ink:#28221c;--paper:#e9ddc7;--muted:#9c8c75;--rust:#8e4937;--gold:#b89a6b;--line:#b8a487}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:26px 16px;display:grid;place-items:center;color:var(--paper);background:radial-gradient(ellipse at 50% 0%,#393027 0,#211d18 42%,#11100e 100%);font-family:Georgia,'Times New Roman',serif}
+main{width:min(760px,100%);position:relative;background:linear-gradient(145deg,#29241e,#1e1b17 70%);border:1px solid #685844;box-shadow:0 24px 80px #0009;padding:clamp(30px,7vw,70px);overflow:hidden}
+main:before{content:"";position:absolute;inset:11px;border:1px solid #75634866;pointer-events:none}
+main:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #9c80502b;border-radius:50%;right:-125px;top:-130px;box-shadow:0 0 0 18px #9c80500b,0 0 0 38px #9c805008}
+.topline{display:flex;justify-content:space-between;gap:10px;color:#aa987b;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.ornament{text-align:center;color:var(--gold);font-size:22px;letter-spacing:.35em;margin:35px 0 18px}
+h1{font-weight:400;font-size:clamp(42px,9vw,76px);line-height:.98;text-align:center;margin:0;color:#eee2ce;font-style:italic}
+.subtitle{text-align:center;color:#b3a187;font-style:italic;margin:18px 0 0;font-size:17px}
+.rule{height:1px;width:90px;background:linear-gradient(90deg,transparent,var(--rust),transparent);margin:30px auto}
+.kicker{text-align:center;text-transform:uppercase;letter-spacing:.25em;font:10px Arial,sans-serif;color:#a58c68}
+p{font-size:18px;line-height:1.85;color:#ded1bd;margin:18px 0}
+p em{color:#d4b88d}
+.salute{font-size:23px;font-style:italic;color:#e5d4b7}
+.center{text-align:center}
+button{position:relative;z-index:1;display:block;margin:30px auto 0;padding:15px 23px;border:1px solid #9b7657;background:#34271f;color:#ead9bd;font:14px Georgia,serif;letter-spacing:.08em;cursor:pointer;transition:.25s}
+button:hover{background:#75402f;border-color:#c49a72}
+.hidden{display:none;animation:reveal .9s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.signature{text-align:center;color:#b99b73;font-style:italic;margin-top:28px;font-size:18px}
+.footer{text-align:center;color:#84745e;font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-top:40px}
+.smallnote{text-align:center;color:#98866e;font-size:13px;font-style:italic}
+@media(max-width:480px){.topline{font-size:8px}p{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="topline"><span>A private little chapter</span><span>No. 01 · For Pranshiiii</span></div>
+  <div class="ornament">✦ &nbsp; ❦ &nbsp; ✦</div>
+  <div class="kicker">Beyond the final page</div>
+  <h1>For<br>Pranshiiii</h1>
+  <div class="subtitle">A note hidden between the lines</div>
+  <div class="rule"></div>
+
+  <p class="salute">Dear Pranshiiii,</p>
+  <p>Well, you made it through <em>Crime and Punishment</em>. A little mystery, a lot of thoughts, and quite a journey between the pages. If you've reached this note, I suppose you've earned a small pause from all that reading.</p>
+  <p>I hope you know how genuinely wonderful you are. You're someone who listens, who makes people feel heard, and who gives your time and attention in a way that matters more than you might realise.</p>
+  <p>I hope life is kind to you. May the things you've been quietly working towards find their way to you. May you meet people who appreciate your heart, and may you always find the courage to keep moving, even when a chapter gets difficult.</p>
+  <p>Keep questioning, keep learning, keep discovering. Don't let one difficult page make you doubt the story you're still writing.</p>
+  <p class="center"><em>You deserve good things, genuine happiness, and countless reasons to be proud of yourself.</em></p>
+
+  <div class="rule"></div>
+  <p class="center">And now, one last little note. Open when you're ready.</p>
+  <button id="revealBtn" type="button">Turn the final page&nbsp; →</button>
+
+  <section id="surprise" class="hidden">
+    <div class="rule"></div>
+    <p class="center">Whatever comes next, trust your pace. Be brave enough to try, patient enough to grow, and kind enough to yourself when things don't go perfectly.</p>
+    <h1 style="font-size:clamp(38px,8vw,60px)">All the besttt!</h1>
+    <p class="center"><strong>Keep going. Keep growing. Be the one.</strong></p>
+    <p class="signature">Your story is only beginning. :)</p>
+    <p class="smallnote">And thank you for being someone who listens.</p>
+  </section>
+  <div class="footer">Finis · But never the end of your story</div>
+</main>
+<script>
+document.getElementById('revealBtn').addEventListener('click',function(){
+  document.getElementById('surprise').classList.remove('hidden');
+  this.textContent='A little reminder, just for you';
+  this.disabled=true;
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+</script>
+</body>
+</html>
