@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171512">
+<title>For Pranshiiii — A Chapter Apart</title>
+<style>
+:root{--night:#171512;--ink:#28221c;--paper:#e9ddc7;--muted:#9c8c75;--rust:#8e4937;--gold:#b89a6b;--line:#b8a487}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:26px 16px;display:grid;place-items:center;color:var(--paper);background:radial-gradient(ellipse at 50% 0%,#393027 0,#211d18 42%,#11100e 100%);font-family:Georgia,'Times New Roman',serif}
+main{width:min(760px,100%);position:relative;background:linear-gradient(145deg,#29241e,#1e1b17 70%);border:1px solid #685844;box-shadow:0 24px 80px #0009;padding:clamp(30px,7vw,70px);overflow:hidden}
+main:before{content:"";position:absolute;inset:11px;border:1px solid #75634866;pointer-events:none}
+main:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #9c80502b;border-radius:50%;right:-125px;top:-130px;box-shadow:0 0 0 18px #9c80500b,0 0 0 38px #9c805008}
+.topline{display:flex;justify-content:space-between;gap:10px;color:#aa987b;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.ornament{text-align:center;color:var(--gold);font-size:22px;letter-spacing:.35em;margin:35px 0 18px}
+h1{font-weight:400;font-size:clamp(42px,9vw,76px);line-height:.98;text-align:center;margin:0;color:#eee2ce;font-style:italic}
+.subtitle{text-align:center;color:#b3a187;font-style:italic;margin:18px 0 0;font-size:17px}
+.rule{height:1px;width:90px;background:linear-gradient(90deg,transparent,var(--rust),transparent);margin:30px auto}
+.kicker{text-align:center;text-transform:uppercase;letter-spacing:.25em;font:10px Arial,sans-serif;color:#a58c68}
+p{font-size:18px;line-height:1.85;color:#ded1bd;margin:18px 0}
+p em{color:#d4b88d}
+.salute{font-size:23px;font-style:italic;color:#e5d4b7}
+.center{text-align:center}
+button{position:relative;z-index:1;display:block;margin:30px auto 0;padding:15px 23px;border:1px solid #9b7657;background:#34271f;color:#ead9bd;font:14px Georgia,serif;letter-spacing:.08em;cursor:pointer;transition:.25s}
+button:hover{background:#75402f;border-color:#c49a72}
+.hidden{display:none;animation:reveal .9s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.signature{text-align:center;color:#b99b73;font-style:italic;margin-top:28px;font-size:18px}
+.footer{text-align:center;color:#84745e;font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-top:40px}
+.smallnote{text-align:center;color:#98866e;font-size:13px;font-style:italic}
+@media(max-width:480px){.topline{font-size:8px}p{font-size:17px}}
+
+.music-player{position:relative;z-index:1;margin:0 auto 34px;padding:19px 20px 16px;max-width:510px;border:1px solid #80664a;background:linear-gradient(135deg,#342b22,#211d18);box-shadow:inset 0 0 24px #0003}
+.music-heading{text-align:center;color:#b99b73;font:9px Arial,sans-serif;letter-spacing:.24em;margin-bottom:15px}
+.music-row{display:flex;align-items:center;gap:15px}
+.play-button{flex:0 0 48px;width:48px;height:48px;margin:0;padding:0;border-radius:50%;font:18px Arial,sans-serif;letter-spacing:0;background:#75402f;border:1px solid #c49a72;color:#f1dfc3}
+.play-button:hover{background:#8e4937}
+.music-info{flex:1;min-width:0}
+.music-title{color:#eadcc6;font-size:16px}
+.music-subtitle{color:#a8957a;font:10px Arial,sans-serif;letter-spacing:.04em;margin-top:4px}
+.progress-track{height:3px;background:#675541;margin-top:11px;overflow:hidden}
+.progress-track div{height:100%;width:0;background:#c59a6c;transition:width .12s linear}
+.music-time{display:flex;justify-content:space-between;color:#98866e;font:10px Arial,sans-serif;margin-top:5px}
+.music-hint{text-align:center;color:#8e7c64;font-size:12px;font-style:italic;margin-top:13px}
+
+
+.album-art{width:190px;height:190px;margin:4px auto 20px;position:relative;display:grid;place-items:center}
+.album-ring{position:absolute;inset:0;border-radius:50%;border:2px solid #c49a72;box-shadow:0 0 0 5px #c49a7222,0 0 24px #c49a7240}
+.album-ring:before,.album-ring:after{content:"";position:absolute;border-radius:50%;border:1px dashed #c49a72aa;inset:8px}
+.album-ring:after{inset:16px;border-style:solid;border-color:#c49a7255}
+.album-art.playing .album-ring{animation:spin 5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.album-photo{width:142px;height:142px;object-fit:cover;border-radius:50%;position:relative;z-index:1;border:3px solid #e3c39c;box-shadow:0 5px 24px #0009}
+.music-row{justify-content:center;flex-wrap:wrap}
+.music-info{width:100%;text-align:center}
+.play-button{margin:0 auto 14px}
+.music-player{max-width:390px}
+
+</style>
+</head>
+<body>
+<main>
+  <div class="topline"><span>A private little chapter</span><span>No. 01 · For Pranshiiii</span></div>
+  <div class="ornament">✦ &nbsp; ❦ &nbsp; ✦</div>
+
+  <section class="music-player" aria-label="Guitar audio player">
+    <div class="music-heading">A LITTLE SOMETHING FOR YOU</div>
+    <div class="album-art" id="albumArt">
+      <div class="album-ring"></div>
+      <img class="album-photo" src="cat-center.webp" alt="A goofy little cat" />
+    </div>
+    <div class="music-row">
+      <button class="play-button" id="musicToggle" type="button" aria-label="Play guitar audio">▶</button>
+      <div class="music-info">
+        <div class="music-title">A song, while you read</div>
+        <div class="music-subtitle">Guitar recording · the first 11 seconds skipped</div>
+        <div class="progress-track"><div id="musicProgress"></div></div>
+        <div class="music-time"><span id="musicCurrent">0:00</span><span id="musicDuration">5:00</span></div>
+      </div>
+    </div>
+    <audio id="guitarAudio" src="pranshiiii-guitar.mp3" preload="metadata"></audio>
+    <div class="music-hint">Press play, then enjoy the letter.</div>
+  </section>
+
+  <div class="kicker">Beyond the final page</div>
+  <h1>For<br>Pranshiiii</h1>
+  <div class="subtitle">A note hidden between the lines</div>
+  <div class="rule"></div>
+
+  <p class="salute">Dear Pranshiiii,</p>
+  <p>Well, you made it through <em>Crime and Punishment</em>. A little mystery, a lot of thoughts, and quite a journey between the pages. If you've reached this note, I suppose you've earned a small pause from all that reading.</p>
+  <p>I hope you know how genuinely wonderful you are. You're someone who listens, who makes people feel heard, and who gives your time and attention in a way that matters more than you might realise.</p>
+  <p>I hope life is kind to you. May the things you've been quietly working towards find their way to you. May you meet people who appreciate your heart, and may you always find the courage to keep moving, even when a chapter gets difficult.</p>
+  <p>Keep questioning, keep learning, keep discovering. Don't let one difficult page make you doubt the story you're still writing.</p>
+  <p class="center"><em>You deserve good things, genuine happiness, and countless reasons to be proud of yourself.</em></p>
+
+  <div class="rule"></div>
+  <p class="center">And now, one last little note. Open when you're ready.</p>
+  <button id="revealBtn" type="button">Turn the final page&nbsp; →</button>
+
+  <section id="surprise" class="hidden">
+    <div class="rule"></div>
+    <p class="center">Whatever comes next, trust your pace. Be brave enough to try, patient enough to grow, and kind enough to yourself when things don't go perfectly.</p>
+    <h1 style="font-size:clamp(38px,8vw,60px)">All the besttt!</h1>
+    <p class="center"><strong>Keep going. Keep growing. Be the one.</strong></p>
+    <p class="signature">Your story is only beginning. :)</p>
+    <p class="smallnote">And thank you for being someone who listens.</p>
+  </section>
+  <div class="footer">Finis · But never the end of your story</div>
+</main>
+<script>
+
+const audio = document.getElementById('guitarAudio');
+const toggle = document.getElementById('musicToggle');
+const progress = document.getElementById('musicProgress');
+const current = document.getElementById('musicCurrent');
+const duration = document.getElementById('musicDuration');
+const albumArt = document.getElementById('albumArt');
+const SKIP_TO = 11;
+const PLAY_LIMIT_MS = 5 * 60 * 1000;
+let hasStarted = false;
+let playedMs = 0;
+let playStartedAt = 0;
+let isCounting = false;
+function stamp(value){ if(!Number.isFinite(value)) return '0:00'; const m=Math.floor(value/60); const s=Math.floor(value%60).toString().padStart(2,'0'); return m+':'+s; }
+function elapsedMs(){ return playedMs + (isCounting ? Date.now()-playStartedAt : 0); }
+function refreshProgress(){
+  const elapsed=Math.min(elapsedMs(),PLAY_LIMIT_MS);
+  current.textContent=stamp(elapsed/1000);
+  progress.style.width=(elapsed/PLAY_LIMIT_MS*100)+'%';
+}
+toggle.addEventListener('click', async () => {
+  if(audio.paused){
+    if(!hasStarted){
+      if(!Number.isFinite(audio.duration) || audio.duration <= SKIP_TO){ return; }
+      audio.currentTime=SKIP_TO;
+      hasStarted=true;
+    }
+    if(elapsedMs() >= PLAY_LIMIT_MS){ return; }
+    try { await audio.play(); } catch(e) { return; }
+  } else { audio.pause(); }
+});
+audio.addEventListener('play',()=>{
+  toggle.textContent='Ⅱ';toggle.setAttribute('aria-label','Pause guitar audio');
+  albumArt.classList.add('playing');
+  if(!isCounting){playStartedAt=Date.now();isCounting=true;}
+});
+audio.addEventListener('pause',()=>{
+  toggle.textContent='▶';toggle.setAttribute('aria-label','Play guitar audio');
+  albumArt.classList.remove('playing');
+  if(isCounting){playedMs += Date.now()-playStartedAt;isCounting=false;}
+  refreshProgress();
+});
+audio.addEventListener('timeupdate',()=>{
+  if(audio.duration && audio.currentTime >= audio.duration-0.12 && elapsedMs()<PLAY_LIMIT_MS){
+    audio.currentTime=SKIP_TO;
+  }
+  if(elapsedMs() >= PLAY_LIMIT_MS){
+    playedMs=PLAY_LIMIT_MS;
+    isCounting=false;
+    audio.pause();
+    refreshProgress();
+  } else { refreshProgress(); }
+});
+audio.addEventListener('loadedmetadata',()=>{
+  if(audio.duration <= SKIP_TO){toggle.disabled=true;toggle.title='Audio is shorter than 11 seconds';}
+});
+
+document.getElementById('revealBtn').addEventListener('click',function(){
+  document.getElementById('surprise').classList.remove('hidden');
+  this.textContent='A little reminder, just for you';
+  this.disabled=true;
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+</script>
+</body>
+</html>
